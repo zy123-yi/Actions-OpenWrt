@@ -167,3 +167,4 @@ rm -rf package/vlmcsd_temp
 rm -rf feeds/packages/lang/golang
 # 拉取最新的 Go 1.26 分支（确保 >= 1.26.11）
 git clone https://github.com/sbwml/packages_lang_golang -b 26.x feeds/packages/lang/golang
+sed -i 's/^PKG_MIRROR_HASH:=.*/PKG_MIRROR_HASH:=skip/' package/custom/vlmcsd/Makefile
