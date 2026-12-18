@@ -163,3 +163,7 @@ rm -rf package/vlmcsd_temp
 ./scripts/feeds update -i
 ./scripts/feeds install -a
 # sed -i 's/192.168.2.18/192.168.2.2/g' package/base-files/files/bin/config_generate
+# 删除旧版 golang
+rm -rf feeds/packages/lang/golang
+# 拉取最新的 Go 1.26 分支（确保 >= 1.26.11）
+git clone https://github.com/sbwml/packages_lang_golang -b 26.x feeds/packages/lang/golang
