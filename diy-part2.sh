@@ -168,7 +168,7 @@ rm -rf package/vlmcsd_temp
 # 拉取最新的 Go 1.26 分支（确保 >= 1.26.11）
 # git clone https://github.com/sbwml/packages_lang_golang -b 26.x feeds/packages/lang/golang
 rm -rf feeds/packages/lang/golang
-sed -i 's/GOTOOLCHAIN=local/GOTOOLCHAIN=auto/g' feeds/packages/lang/golang/golang-build.sh
-# git clone https://github.com/sbwml/packages_lang_golang -b 27.x feeds/packages/lang/golang
+# sed -i 's/GOTOOLCHAIN=local/GOTOOLCHAIN=auto/g' feeds/packages/lang/golang/golang-build.sh
+git clone https://github.com/sbwml/packages_lang_golang -b 27.x feeds/packages/lang/golang
 ./scripts/feeds install -a -f -p packages
 sed -i 's/^PKG_MIRROR_HASH:=.*/PKG_MIRROR_HASH:=skip/' package/custom/vlmcsd/Makefile
