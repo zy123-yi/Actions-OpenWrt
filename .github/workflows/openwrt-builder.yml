@@ -1,4 +1,4 @@
-name: OpenWrt Builder 
+name: OpenWrt Builder
 
 on:
   repository_dispatch:
